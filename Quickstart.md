@@ -20,4 +20,4 @@ docker-compose logs -f
 
 The development environment includes seed data to demonstrate application features.
 
-Navigate to [](http://localhost:8080) and login with email `albus` password `albus`
+Navigate to [http://localhost:8080](http://localhost:8080) and login with email `albus` password `albus`
