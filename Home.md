@@ -11,3 +11,5 @@ Adversary Simulators High-Fidelity Intelligence and Reporting Toolkit. This repo
 - [Configuration](configuration)
 	- [Account Configuration](accountconfig)
 	- [Admin Configuration](adminconfig)
+	- [Frontend Configuration](frontendconfig)
+	- [Backend Configuration](backendconfig)
