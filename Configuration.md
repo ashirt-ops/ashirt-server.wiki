@@ -1,0 +1,5 @@
+- [Configuration](configuration)
+	- [Account Configuration](accountconfig)
+	- [Admin Configuration](adminconfig)
+	- [Frontend Configuration](frontendconfig)
+	- [Backend Configuration](backendconfig)
