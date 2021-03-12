@@ -10,12 +10,7 @@ cd ashirt-server
 
 ### Run development environment
 ```
-docker-compose up -d
-```
-
-### Tail logs (optional)
-```
-docker-compose logs -f
+docker-compose up
 ```
 
 ### Login
