@@ -1,4 +1,4 @@
-Ashirt currently supports x evidence types. If you would like to see a new type of evidence supported, please open a [feature request](https://github.com/theparanoids/ashirt-server/issues/new?assignees=&labels=enhancement%2C+triage&template=feature-request.md)
+Ashirt currently supports the four evidence types below. If you would like to see a new type of evidence supported, please open a [feature request](https://github.com/theparanoids/ashirt-server/issues/new?assignees=&labels=enhancement%2C+triage&template=feature-request.md)
 
 ### Screenshots/Images
 
