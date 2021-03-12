@@ -1,3 +1,7 @@
+### Access Admin Settings
+
+[[/image/asettings.png]]
+
 ### User Management
 
 [[/image/asettings_users.png]]
