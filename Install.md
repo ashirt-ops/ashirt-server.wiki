@@ -1,3 +1,1 @@
-## Install
-
 Instructions for building and installation are available for the [frontend](frontend/Readme.md) and [backend](backend/Readme.md). These cover the various components and configuration options necessary for deployment and outlines how the components interact. Due to the current build process and our internal deployment artifacts are not currently available but will be as we transition to more public tooling.

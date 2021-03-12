@@ -1,3 +1,9 @@
 ## Configuration
 
-All configuration options for the backend are described [here](bakend/Readme.md).
+### Authentication
+
+### MFA
+
+### User Management
+
+### Operation Management
