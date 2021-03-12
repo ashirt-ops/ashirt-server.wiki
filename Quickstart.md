@@ -1,5 +1,7 @@
 The recommended way to try out ashirt-server is with the provided docker-compose.yml files. This development environment includes seed data to demonstrate application features.
 
+You may also want to look at [ashirt](https://github.com/theparanoids/ashirt/wiki/Quickstart) and [aterm](https://github.com/theparanoids/aterm/wiki/Quickstart), the client applications.
+
 ### Clone the repository  
 ```
 git clone https://github.com/theparanoids/ashirt-server.git
@@ -40,5 +42,3 @@ Navigate to [http://localhost:8080](http://localhost:8080) and login with email 
 
 [[/image/gantt.png]]
 
-
-See [Usage](usage) to explore ashirt-server, or take a look at [ashirt](https://github.com/theparanoids/ashirt/wiki/Quickstart), the client application.
