@@ -8,4 +8,5 @@ Adversary Simulators High-Fidelity Intelligence and Reporting Toolkit. This repo
 - [Quickstart](quickstart)
 - [Evidence](evidence)
 - [Configuration](configuration)
+- [Account Configuration](config/account)
 - [Usage](usage)
