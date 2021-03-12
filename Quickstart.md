@@ -27,7 +27,7 @@ Navigate to [http://localhost:8080](http://localhost:8080) and login with email 
 
 [[/image/query.png]]
 
-### Review Aggregate Findinds
+### Review Aggregate Findings
 
 [[/image/findings.png]]
 
