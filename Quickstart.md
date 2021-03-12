@@ -20,6 +20,6 @@ docker-compose logs -f
 
 Navigate to [http://localhost:8080](http://localhost:8080) and login with email `albus` password `albus`
 
-[[https://github.com/theparanoids/ashirt-server/blob/main/imgage/operation.png|alt=operation_view]]
+[[/image/operation.png]]
 
 See [Usage](usage) to explore ashirt-server, or take a look at [ashirt](https://github.com/theparanoids/ashirt/wiki/Quickstart), the client application.
