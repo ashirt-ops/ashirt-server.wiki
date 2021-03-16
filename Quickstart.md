@@ -2,7 +2,7 @@ The recommended way to try out ashirt-server is with the provided docker-compose
 
 You may also want to look at [ashirt](https://github.com/theparanoids/ashirt/wiki/Quickstart) and [aterm](https://github.com/theparanoids/aterm/wiki/Quickstart), the client applications.
 
-### ✔️ Clone the repository
+### 👕 Clone the repository
 ```
 git clone https://github.com/theparanoids/ashirt-server.git
 cd ashirt-server
@@ -13,7 +13,7 @@ cd ashirt-server
 docker-compose up
 ```
 
-### 🧑‍💻 Login
+### ✅ Login
 
 Navigate to [http://localhost:8080](http://localhost:8080) and login with email `albus` password `albus`
 
