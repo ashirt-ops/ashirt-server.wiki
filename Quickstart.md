@@ -17,23 +17,26 @@ docker-compose up
 
 Navigate to [http://localhost:8080](http://localhost:8080) and login with email `albus` password `albus`
 
-### View Operations
-
+View Operations
+--------------
+After login you will be presented with the operations view. Operations can be created by clicking the `New Operation` button. Operations can be edited by clicking the pencil icon in the top-right corner of an operation tile.
 [[/image/operation.png]]
 
-### Browse and Search Evidence
+Browse and Search Evidence
+--------------
+Select an operation to enter timeline view. By default this view shows accumulated evidence in descending order by date. The `Filter Timeline` bar on top supports free-form queries. A query builder can be access by clicking the pencil icon on the right side of the `Filter Timeline` bar.
 
 [[/image/evidence_screen.png]]
-
 [[/image/query.png]]
 
-### Review Aggregate Findings
-
+Review Aggregate Findings
+--------------
+Findings are created from evidence, and inherit all sources and tags. Findings can be created within timeline view by clicking `Create Finding` in the top-right corner.
 [[/image/findings.png]]
-
 [[/image/findings_detail.png]]
 
-### Map Velocity
-
+Map Operation Velocity
+--------------
+Each operation has a gantt chart that can be accessed by clicking the magnifying glass icon on the operation tile, or within the timeline view.
 [[/image/gantt.png]]
 
