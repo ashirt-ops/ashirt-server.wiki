@@ -8,7 +8,6 @@ Documenting and reporting is a key part of our jobs and generally the part we al
 
 Wiki Table of Contents
 --------------
-- [Background](background)
 - [Quickstart](quickstart)
 - [Evidence](evidence)
 - [Configuration](configuration)
