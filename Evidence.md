@@ -2,22 +2,24 @@ Ashirt currently supports the four evidence types below. If you would like to se
 
 📷 Screenshots/Images
 --------------
-We save a ton of screenshots. Ashirt give's them context with descriptions, tags, and timestamps.
+We save a ton of screenshots! Ashirt give's them context with descriptions, tags, and timestamps.
 
 [[/image/evidence_screen.png]]
 
 📋 Code Blocks
 --------------
-Code blocks allow for the upload of freeform text, and provide syntax highlighting.
+Code blocks allow for the upload of freeform text, and provide syntax highlighting. They are great to use when uploading code, configuration files, credentials, and even small database exports!
 
 [[/image/evidence_code.png]]
 
 🐢 Terminal Recordings
 --------------
-Terminal recordings can be created and uploaded via [aterm](https://github.com/theparanoids/aterm)
+Terminal recordings can be created and uploaded via [aterm](https://github.com/theparanoids/aterm) This is especially useful to demonstrate multi-step exploits, or to record script output. 
 
 [[/image/evidence_term.png]]
 
-📄 HTTP Archive
+📄 HTTP Archive (coming soon)
 --------------
+HTTP archive (HAR) files can be uploaded through the web ui. Eventually a burp plugin will be created to send requests directly.
+
 [[/image/evidence_har.png]]
